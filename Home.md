@@ -27,6 +27,7 @@
 
 ## Контроллер
 - ATmega328P (Распиновка под Arduino Pro Mini или Arduino Pro);
+- [Печатная плата и схема элементной базы;](https://github.com/falconArdente/Car-controller_android-application/wiki/BreadBoard-layout)
 - Среда разработки Arduino 1.8.
 
 ## Bluetooth - модуль
