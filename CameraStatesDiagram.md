@@ -1,1 +1,2 @@
-![StatesDiagram](https://github.com/user-attachments/assets/97f4ba88-fb7c-4839-9752-4e2d016a9b71)
+![StatesDiagram](https://github.com/user-attachments/assets/6f1152a1-6892-41e2-a56b-fcf3c0bc9f25)
+
