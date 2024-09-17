@@ -28,7 +28,8 @@
 - `ControllerForCommUnitInterface` - контракт взаимодействия модуля связи и контроллера
 - `DxBT18BluetoothModule` - класс модуля связи DX-BT18
 - `Timings`- Структура для хранения настроек временнЫх параметров, используется как Singleton
-## `src и build.gradle.kts` - Код android-приложения
+## `src и build.gradle.kts` - Код android-приложения пакеты разложены по слоям чистой архитектуры
+- `BLEssedCentral`- класс data-слоя для коммуникации по Bluetooth Low Energy, использует библиотеку [BLESSED for Android](https://github.com/weliem/blessed-android)
 
 # Аппаратная платформа и среда разработки
 
